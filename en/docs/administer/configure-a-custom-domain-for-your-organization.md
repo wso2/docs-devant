@@ -174,7 +174,7 @@ To add a custom URL for your integration, follow the steps given below:
     ![Approved custom URL]({{base_path}}/assets/img/administer/configure-domain/approved-custom-url.png)
 
 !!! info "Note"
-     By default, any user with the `Manage URL Mappings` permission can deploy custom URL mappings. For better governance, you can configure an approval process for URL mappings using [Devant Workflows](./configure-approvals-for-devant-workflows.md).
+     By default, any user with the `Manage URL Mappings` permission can deploy custom URL mappings. For better governance, you can configure an approval process for URL mappings using Devant Workflows.
 
    Once deployed, both the custom URL and the default URL can be used to access the integration. 
     
